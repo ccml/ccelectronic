@@ -1,0 +1,46 @@
+questions:
+  - question: Un seul fil relie la borne + d'une pile à une lampe. La lampe s'allume-t-elle ?
+    choix:
+      - texte: Non, car la boucle n'est pas fermée.
+        juste: true
+        explication: Les charges doivent pouvoir revenir à l'autre borne de la pile.
+      - texte: Oui, car le courant arrive par la borne +.
+        explication: Sans chemin de retour, les charges ne peuvent pas avancer durablement.
+      - texte: Oui, mais elle brille deux fois moins.
+        explication: Une boucle coupée ne laisse passer aucun courant, pas la moitié.
+  - question: Sur le symbole d'une pile, que désigne le trait long ?
+    choix:
+      - texte: La borne −
+        explication: C'est l'inverse, le trait court désigne le −.
+      - texte: La borne +
+        juste: true
+        explication: Trait long pour le +, trait court pour le −.
+      - texte: La masse
+        explication: La masse a son propre symbole, fait de traits de plus en plus courts.
+  - question: L'interrupteur est placé après la lampe, du côté de la borne −. On l'ouvre. Que se passe-t-il ?
+    choix:
+      - texte: La lampe reste allumée, car le courant l'atteint avant l'interrupteur.
+        explication: Le courant ne part pas en éclaireur. Une boucle coupée en un point l'est pour tous.
+      - texte: La lampe faiblit peu à peu en vidant le fil.
+        explication: Le fil ne se vide pas. Les électrons s'arrêtent d'avancer presque tous en même temps.
+      - texte: La lampe s'éteint aussitôt.
+        juste: true
+        explication: L'intensité est la même dans toute la boucle. Si elle est nulle quelque part, elle est nulle partout.
+  - question: Qu'est-ce qui rend un court-circuit dangereux ?
+    choix:
+      - texte: Le courant y est nul, donc la pile s'abîme.
+        explication: Un courant nul, c'est le circuit ouvert, sans danger. Le court-circuit fait l'inverse.
+      - texte: Le courant y devient très grand et fait chauffer le fil et la source.
+        juste: true
+        explication: Aucun récepteur ne limite le courant. Une batterie au lithium peut même prendre feu.
+      - texte: La tension de la pile y augmente fortement.
+        explication: La tension a plutôt tendance à s'effondrer. C'est le courant qui s'emballe.
+  - question: Sur un schéma, deux composants sont reliés par un simple trait. Que sait-on des deux extrémités du trait ?
+    choix:
+      - texte: Elles sont au même potentiel.
+        juste: true
+        explication: Le trait est un conducteur supposé parfait, donc la tension entre ses extrémités est nulle.
+      - texte: La plus éloignée de la pile a un potentiel plus faible.
+        explication: Le conducteur du schéma est supposé parfait. Sa longueur dessinée ne compte pas.
+      - texte: Elles sont proches l'une de l'autre dans le montage réel.
+        explication: Un schéma montre les liaisons, pas la position des composants.

@@ -1,0 +1,31 @@
+<a class="evitement" href="#contenu">{{ 'nav.evitement' | translate }}</a>
+
+<header class="bandeau">
+  <div class="conteneur bandeau-interieur">
+    <a class="marque" routerLink="/">{{ nomSite }}</a>
+    <nav [attr.aria-label]="'nav.principale' | translate">
+      <a
+        routerLink="/"
+        routerLinkActive="actif"
+        ariaCurrentWhenActive="page"
+        [routerLinkActiveOptions]="{ exact: true }"
+        >{{ 'nav.programme' | translate }}</a
+      >
+      <a routerLink="/glossaire" routerLinkActive="actif" ariaCurrentWhenActive="page">{{
+        'nav.glossaire' | translate
+      }}</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu" tabindex="-1">
+  <router-outlet />
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <p>{{ 'pied.securite' | translate }}</p>
+  </div>
+</footer>
+
+<app-mise-a-jour />

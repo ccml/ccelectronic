@@ -1,0 +1,42 @@
+<div class="conteneur page">
+  <header class="entete">
+    <app-numero [chiffre]="fiche().ordre" class="entete-numero" />
+    <h1>{{ fiche().titre }}</h1>
+  </header>
+
+  <app-contenu-html [html]="fiche().introHtml" />
+
+  @if (lecons().length) {
+    <h2>{{ 'module.lecons' | translate }}</h2>
+    <ol class="lecons">
+      @for (l of lecons(); track l.slug) {
+        <li>
+          <h3>
+            <a [routerLink]="['/', l.module, l.slug]">{{ l.titre }}</a>
+          </h3>
+          <p>{{ l.description }}</p>
+          <p class="meta">
+            {{ 'lecon.lecture' | translate: { minutes: l.minutesLecture } }}
+            @if (progression.resultat(l); as r) {
+              <span [class.maitrisee]="progression.maitrisee(l)">
+                {{
+                  (progression.maitrisee(l) ? 'module.quizReussi' : 'module.quizARevoir')
+                    | translate: r
+                }}
+              </span>
+            }
+          </p>
+        </li>
+      }
+    </ol>
+  }
+  @if (fiche().aVenir.length) {
+    <h2>{{ 'module.aVenir' | translate }}</h2>
+    <p class="meta">{{ 'module.aVenirNote' | translate }}</p>
+    <ul class="a-venir">
+      @for (titre of fiche().aVenir; track titre) {
+        <li>{{ titre }}</li>
+      }
+    </ul>
+  }
+</div>

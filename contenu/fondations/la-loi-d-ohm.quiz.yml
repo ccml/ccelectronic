@@ -1,0 +1,46 @@
+questions:
+  - question: Une résistance de 2 kΩ a 10 V à ses bornes. Quelle intensité la traverse ?
+    choix:
+      - texte: 20 mA
+        explication: Tu as multiplié. Pour trouver I, on divise U par R.
+      - texte: 5 mA
+        juste: true
+        explication: 10 V ÷ 2 kΩ = 5 mA, grâce au raccourci des volts divisés par des kilo-ohms.
+      - texte: 5 A
+        explication: Tu as oublié de convertir. 2 kΩ font 2 000 Ω, donc 0,005 A.
+  - question: On garde la même tension et on double la résistance. Que devient le courant ?
+    choix:
+      - texte: Il est divisé par deux.
+        juste: true
+        explication: I = U / R. Un dénominateur deux fois plus grand donne un résultat deux fois plus petit.
+      - texte: Il double.
+        explication: Il doublerait si on doublait la tension. Une résistance plus grande freine davantage.
+      - texte: Il ne change pas, car il est fixé par la pile.
+        explication: La pile fixe la tension. Le courant dépend aussi de la résistance.
+  - question: Une résistance est traversée par 30 mA et a 3 V à ses bornes. Que vaut-elle ?
+    choix:
+      - texte: 90 Ω
+        explication: Tu as multiplié 3 par 30. Il faut diviser la tension par l'intensité en ampères.
+      - texte: 0,1 Ω
+        explication: Tu as divisé 3 par 30 sans convertir les milliampères en ampères.
+      - texte: 100 Ω
+        juste: true
+        explication: R = U / I = 3 / 0,030 = 100 Ω.
+  - question: Quelle est la valeur d'une résistance aux anneaux brun, noir, rouge, or ?
+    choix:
+      - texte: 102 Ω
+        explication: Le troisième anneau n'est pas un chiffre mais le nombre de zéros à ajouter.
+      - texte: 1 kΩ
+        juste: true
+        explication: "Brun = 1, noir = 0, rouge = deux zéros : 1 000 Ω, à 5 % près."
+      - texte: 10 kΩ
+        explication: Il y a un zéro de trop. 10 suivi de deux zéros fait 1 000, pas 10 000.
+  - question: Aucun courant ne traverse une résistance de 1 kΩ. Quelle est la tension à ses bornes ?
+    choix:
+      - texte: 0 V
+        juste: true
+        explication: U = R × I = 1 000 × 0 = 0 V. Ses deux bornes sont au même potentiel.
+      - texte: Celle de la pile
+        explication: C'est ce qu'on trouve aux bornes d'un interrupteur ouvert, pas d'une résistance sans courant.
+      - texte: On ne peut pas savoir.
+        explication: "La loi d'Ohm suffit : R fois zéro donne toujours zéro."

@@ -1,0 +1,46 @@
+questions:
+  - question: Deux électrons sont placés l'un près de l'autre. Que font-ils ?
+    choix:
+      - texte: Ils s'attirent.
+        explication: Seules les charges de signes contraires s'attirent, comme un proton et un électron.
+      - texte: Ils se repoussent.
+        juste: true
+        explication: Tous deux sont négatifs, et les charges de même signe se repoussent.
+      - texte: Rien, car ils ne se touchent pas.
+        explication: La force électrique agit à distance. C'est elle qui fait sauter les bouts de papier vers le ballon.
+  - question: Un ballon frotté sur de la laine devient négatif. Pourquoi ?
+    choix:
+      - texte: Le frottement a créé des électrons sur le ballon.
+        explication: La charge ne se crée pas. Ces électrons existaient déjà, ailleurs.
+      - texte: Le ballon a perdu des protons.
+        explication: Les protons sont enfermés dans les noyaux et ne bougent pas par frottement. Seuls des électrons changent de place.
+      - texte: Des électrons sont passés de la laine au ballon.
+        juste: true
+        explication: Le ballon a un excès d'électrons, et la laine en a perdu autant. La charge totale est conservée.
+  - question: Qu'est-ce qui fait du cuivre un bon conducteur ?
+    choix:
+      - texte: Certains de ses électrons sont libres de circuler dans tout le métal.
+        juste: true
+        explication: Chaque atome de cuivre laisse partir environ un électron, qui se déplace dans tout le matériau.
+      - texte: Il contient plus d'électrons que de protons.
+        explication: Un morceau de cuivre est neutre et contient autant des uns que des autres. Ce qui compte est la liberté des électrons, pas leur nombre total.
+      - texte: Ses protons se déplacent facilement.
+        explication: Les protons restent dans les noyaux, qui ne se déplacent pas dans un solide.
+  - question: Que représente un coulomb ?
+    choix:
+      - texte: La charge d'un seul électron.
+        explication: "Celle-ci est bien plus petite : environ 1,6 × 10⁻¹⁹ C."
+      - texte: Une vitesse de déplacement des charges.
+        explication: Le coulomb mesure une quantité de charge. Il ne dit rien du mouvement.
+      - texte: La charge totale de milliards de milliards d'électrons.
+        juste: true
+        explication: Il en faut environ 6,24 milliards de milliards pour faire un coulomb, en valeur absolue.
+  - question: Un fil de cuivre posé sur la table, relié à rien, est-il chargé ?
+    choix:
+      - texte: Non, il est neutre, bien qu'il contienne des électrons libres.
+        juste: true
+        explication: Les charges négatives des électrons sont exactement compensées par les noyaux positifs.
+      - texte: Oui, il est négatif, puisqu'il contient des électrons libres.
+        explication: Ces électrons sont libres mais pas en excès. Les noyaux positifs les compensent.
+      - texte: Oui, il est positif, puisque ses atomes ont laissé partir des électrons.
+        explication: Les électrons ont quitté leur atome, mais pas le fil. Le total reste nul.

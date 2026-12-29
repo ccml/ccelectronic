@@ -1,0 +1,13 @@
+<div role="status">
+  @if (disponible()) {
+    <div class="annonce">
+      <p>{{ 'miseAJour.message' | translate }}</p>
+      <button type="button" class="bouton" (click)="recharger()">
+        {{ 'miseAJour.recharger' | translate }}
+      </button>
+      <button type="button" class="plus-tard" (click)="disponible.set(false)">
+        {{ 'miseAJour.plusTard' | translate }}
+      </button>
+    </div>
+  }
+</div>

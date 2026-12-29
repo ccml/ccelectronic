@@ -1,0 +1,265 @@
+// Identité visuelle : le cahier de laboratoire (papier quadrillé, encre) et,
+// pour repérer les modules, le code couleur des résistances (1 = brun, 2 = rouge…).
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --papier: #eef3f3;
+  --page: #fbfdfd;
+  --quadrillage: #d3e0e1;
+  --trait: #bccbce;
+  --encre: #14283a;
+  --encre-2: #465b6b;
+  --lien: #1a4f9c;
+  --juste: #1c6b45;
+  --juste-fond: #e2f1e8;
+  --faux: #a62b23;
+  --faux-fond: #f9e6e3;
+
+  // Code couleur normalisé des résistances : le chiffre donne la couleur.
+  --code-0: #1b1b1b;
+  --code-1: #7a4a21;
+  --code-2: #c8322b;
+  --code-3: #e07a1f;
+  --code-4: #f0c62e;
+  --code-5: #2f8a4c;
+  --code-6: #2760b8;
+  --code-7: #7b4aa8;
+  --code-8: #7f8a90;
+  --code-9: #ffffff;
+
+  --police-titre: 'Bricolage Grotesque', 'Avenir Next', system-ui, sans-serif;
+  --police-texte: 'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
+  /** Longueur de ligne confortable pour la lecture. */
+  --mesure: 42rem;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--encre);
+  font: 1.125rem/1.65 var(--police-texte);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--police-titre);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5.5vw, 3.4rem);
+}
+
+a {
+  color: var(--lien);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--lien);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.conteneur {
+  width: 100%;
+  max-width: 68rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+
+  @media (min-width: 700px) {
+    padding-inline: 2rem;
+  }
+}
+
+.page {
+  padding-block: 2rem 1rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--encre);
+  color: var(--page);
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover {
+    background: var(--lien);
+  }
+}
+
+// Texte des leçons, produit par scripts/contenu.mjs.
+.prose {
+  display: block;
+  max-width: var(--mesure);
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  p,
+  ul,
+  ol {
+    margin: 0 0 1.15em;
+  }
+
+  li + li {
+    margin-top: 0.35em;
+  }
+
+  h2 {
+    margin: 2.75rem 0 0.75rem;
+    font-size: clamp(1.55rem, 3.2vw, 1.95rem);
+    scroll-margin-top: 1.5rem;
+  }
+
+  h3 {
+    margin: 2rem 0 0.5rem;
+    font-size: 1.3rem;
+  }
+
+  a.terme {
+    color: inherit;
+    text-decoration: underline dotted var(--encre-2);
+    text-decoration-thickness: 1.5px;
+
+    &:hover {
+      color: var(--lien);
+    }
+  }
+
+  a.externe::after {
+    content: ' ↗';
+    font-size: 0.8em;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0.5rem 0 1.5rem;
+    border: 1px solid var(--trait);
+    border-radius: 6px;
+    background: var(--page);
+  }
+
+  math {
+    font-size: 1.1em;
+  }
+
+  math[display='block'] {
+    margin: 1.25rem 0;
+    overflow-x: auto;
+    font-size: 1.45em;
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    margin: 0 0 1.5rem;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+  }
+
+  th,
+  td {
+    padding: 0.45rem 1.25rem 0.45rem 0;
+    border-bottom: 1px solid var(--trait);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-family: var(--police-titre);
+  }
+
+  aside,
+  details {
+    margin: 1.75rem 0;
+    padding: 1.1rem 1.4rem;
+    border: 1px solid var(--trait);
+    border-radius: 6px;
+    background: var(--page);
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+
+    ul,
+    ol {
+      padding-left: 1.2rem;
+    }
+  }
+
+  .bloc-titre {
+    margin-bottom: 0.4rem;
+    font-family: var(--police-titre);
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+
+  .definition {
+    border-color: var(--lien);
+  }
+
+  .piege {
+    border-color: var(--faux);
+
+    .bloc-titre {
+      color: var(--faux);
+    }
+  }
+
+  .a-retenir {
+    border: 0;
+    background: var(--encre);
+    color: var(--page);
+  }
+
+  .solution {
+    margin-top: -1rem;
+
+    summary {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--lien);
+      cursor: pointer;
+    }
+
+    &[open] summary {
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  .interactif {
+    display: block;
+  }
+}

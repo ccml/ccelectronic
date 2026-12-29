@@ -1,0 +1,58 @@
+.entete {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+
+  h1 {
+    margin: 0;
+  }
+}
+
+.entete-numero {
+  font-size: 2rem;
+}
+
+h2 {
+  margin: 3rem 0 0.75rem;
+}
+
+.lecons {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding-block: 1.25rem;
+    border-top: 1px solid var(--trait);
+  }
+
+  h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.35rem;
+  }
+
+  p {
+    margin: 0 0 0.35rem;
+    max-width: var(--mesure);
+  }
+}
+
+.meta {
+  color: var(--encre-2);
+  font-size: 0.95rem;
+}
+
+.maitrisee {
+  color: var(--juste);
+  font-weight: 700;
+}
+
+.a-venir {
+  margin: 0;
+  padding-left: 1.2rem;
+
+  li {
+    padding: 0.2rem 0;
+  }
+}

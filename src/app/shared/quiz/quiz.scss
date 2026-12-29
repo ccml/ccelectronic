@@ -1,0 +1,120 @@
+:host {
+  display: block;
+  max-width: var(--mesure);
+  margin-top: 4rem;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.95rem;
+}
+
+.consigne {
+  margin: 0 0 1.5rem;
+  color: var(--encre-2);
+}
+
+.questions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: question;
+
+  > li {
+    counter-increment: question;
+    padding-block: 1.5rem;
+    border-top: 1px solid var(--trait);
+  }
+}
+
+.question {
+  margin: 0 0 0.9rem;
+  font-weight: 700;
+
+  &::before {
+    content: counter(question) '. ';
+  }
+}
+
+.choix {
+  display: grid;
+  gap: 0.5rem;
+
+  button {
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--trait);
+    border-radius: 6px;
+    background: var(--page);
+    text-align: left;
+    line-height: 1.45;
+
+    &:not(.repondu):hover {
+      border-color: var(--encre);
+    }
+
+    &.repondu {
+      cursor: default;
+    }
+
+    &.juste {
+      border-color: var(--juste);
+      background: var(--juste-fond);
+
+      &::after {
+        content: ' ✓';
+        color: var(--juste);
+        font-weight: 700;
+      }
+    }
+
+    &.faux {
+      border-color: var(--faux);
+      background: var(--faux-fond);
+
+      &::after {
+        content: ' ✗';
+        color: var(--faux);
+        font-weight: 700;
+      }
+    }
+  }
+}
+
+.correction {
+  margin: 0.9rem 0 0;
+}
+
+.bilan {
+  padding: 1.4rem;
+  border: 2px solid var(--encre);
+  border-radius: 6px;
+  background: var(--page);
+
+  p {
+    margin: 0 0 0.75rem;
+  }
+
+  .score {
+    font-family: var(--police-titre);
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.25rem;
+    margin: 1rem 0 0;
+  }
+}
+
+.recommencer {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--lien);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

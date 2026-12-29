@@ -1,0 +1,83 @@
+{
+  "site": {
+    "accroche": "Un cours complet, de la charge électrique au microcontrôleur. Une notion à la fois, et un quiz pour vérifier qu’elle est acquise avant la suivante."
+  },
+  "nav": {
+    "principale": "Navigation principale",
+    "programme": "Programme",
+    "glossaire": "Glossaire",
+    "evitement": "Aller au contenu"
+  },
+  "accueil": {
+    "programme": "Le programme",
+    "note": "La couleur de chaque module suit le code des résistances : 1 brun, 2 rouge, 3 orange… À la fin du cours, tu le connaîtras par cœur. Les leçons sans lien ne sont pas encore écrites.",
+    "commencer": "Commencer : {{titre}}",
+    "reprendre": "Reprendre : {{titre}}"
+  },
+  "module": {
+    "lecons": "Les leçons",
+    "aVenir": "Leçons à venir",
+    "aVenirNote": "Elles seront écrites quand le module précédent sera maîtrisé.",
+    "quizReussi": "Maîtrisée ({{bonnes}}/{{total}} au quiz)",
+    "quizARevoir": "À revoir ({{bonnes}}/{{total}} au quiz)"
+  },
+  "lecon": {
+    "numero": "Leçon {{numero}}",
+    "lecture": "{{minutes}} min de lecture.",
+    "miseAJour": "Mise à jour le {{date}}.",
+    "objectifs": "À la fin de cette leçon, tu sauras",
+    "prerequis": "Cette leçon s’appuie sur une leçon que tu n’as pas encore validée :",
+    "maitrisee": "maîtrisée",
+    "navigation": "Leçons voisines",
+    "precedente": "Leçon précédente",
+    "suivante": "Leçon suivante",
+    "chargement": "Chargement de la leçon…",
+    "erreur": "Cette leçon n’a pas pu être chargée. Vérifie ta connexion, puis recharge la page."
+  },
+  "quiz": {
+    "titre": "Vérifie que c’est acquis",
+    "consigne": "Réponds sans remonter dans le texte. La leçon est validée à partir de 80 % de bonnes réponses.",
+    "dejaMaitrisee": "Tu as déjà validé cette leçon. Refais le quiz quand tu veux pour réviser.",
+    "juste": "Exact.",
+    "faux": "Pas tout à fait.",
+    "score": "{{bonnes}} bonnes réponses sur {{total}}",
+    "reussi": "Leçon validée. Tu peux passer à la suite.",
+    "aRevoir": "Relis les explications ci-dessus et les passages concernés, puis recommence le quiz.",
+    "suivante": "Continuer : {{titre}}",
+    "finDuCours": "C’était la dernière leçon disponible. Demande le bilan du module à ton professeur pour ouvrir la suite.",
+    "recommencer": "Recommencer le quiz"
+  },
+  "glossaire": {
+    "lettres": "Aller à la lettre"
+  },
+  "introuvable": {
+    "titre": "Cette page n’existe pas",
+    "texte": "L’adresse est peut-être mal saisie, ou la page a été déplacée. Repars du programme ou choisis un module.",
+    "retour": "Revenir au programme"
+  },
+  "pied": {
+    "securite": "Sécurité : toutes les expériences de ce cours se font avec des piles ou une alimentation USB. Ne travaille jamais sur le secteur (230 V)."
+  },
+  "ohm": {
+    "tension": "Tension U",
+    "resistance": "Résistance R",
+    "axeU": "tension U (V)",
+    "axeI": "intensité I (mA)",
+    "description": "Graphique de l’intensité en fonction de la tension : une droite qui part de zéro, d’autant plus inclinée que la résistance est faible.",
+    "legende": "Toutes les valeurs possibles pour cette résistance sont sur la droite bleue. Le point rouge est ton réglage."
+  },
+  "diviseur": {
+    "r1": "Résistance R1",
+    "r2": "Résistance R2",
+    "charge": "Brancher une charge de 1 kΩ sur la sortie",
+    "sortie": "Tension de sortie",
+    "aVide": "Sans charge",
+    "description": "Jauge de la tension de sortie, de 0 à 9 volts : {{sortie}} volts.",
+    "legende": "Source de 9 V. Le trait rouge marque la sortie sans charge : plus la jauge s’en écarte, plus la charge perturbe le montage."
+  },
+  "miseAJour": {
+    "message": "Une nouvelle version du cours est prête.",
+    "recharger": "Mettre à jour",
+    "plusTard": "Plus tard"
+  }
+}

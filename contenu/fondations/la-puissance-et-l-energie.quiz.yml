@@ -1,0 +1,46 @@
+questions:
+  - question: Un petit moteur reçoit 0,5 A sous 6 V. Quelle puissance reçoit-il ?
+    choix:
+      - texte: 12 W
+        explication: Tu as divisé 6 par 0,5. La puissance est un produit, U × I.
+      - texte: 3 W
+        juste: true
+        explication: P = U × I = 6 × 0,5 = 3 W.
+      - texte: 6,5 W
+        explication: On multiplie la tension par l'intensité, on ne les additionne pas.
+  - question: On double la tension aux bornes d'une résistance. Que devient la puissance qu'elle dissipe ?
+    choix:
+      - texte: Elle est multipliée par quatre.
+        juste: true
+        explication: La tension double, et le courant aussi. Leur produit est donc multiplié par quatre.
+      - texte: Elle double.
+        explication: Tu oublies que le courant double lui aussi, d'après la loi d'Ohm.
+      - texte: Elle ne change pas, car la résistance est la même.
+        explication: P = U² / R dépend fortement de la tension, même si R est fixe.
+  - question: Quelle est la différence entre puissance et énergie ?
+    choix:
+      - texte: Aucune, ce sont deux mots pour la même grandeur.
+        explication: Un appareil puissant utilisé une seconde peut consommer moins d'énergie qu'une veilleuse allumée tout l'hiver.
+      - texte: L'énergie est la puissance divisée par le temps.
+        explication: C'est l'inverse. La puissance est l'énergie divisée par la durée.
+      - texte: La puissance est l'énergie transférée à chaque seconde.
+        juste: true
+        explication: Un watt vaut un joule par seconde. L'énergie s'accumule avec la durée.
+  - question: Une résistance d'un quart de watt vaut 1 kΩ et reçoit 10 V. Que faut-il en penser ?
+    choix:
+      - texte: Elle va griller, car 10 V dépassent 0,25 W.
+        explication: On ne compare pas des volts à des watts. Il faut d'abord calculer la puissance.
+      - texte: Elle dissipe 0,1 W, avec une marge confortable.
+        juste: true
+        explication: P = 10² / 1 000 = 0,1 W, soit moins de la moitié de sa limite.
+      - texte: Elle dissipe 10 W et va griller.
+        explication: Reprends le calcul. 10² / 1 000 = 0,1 W, et non 10 W.
+  - question: Une ampoule LED de 10 W reste allumée 5 heures. Quelle énergie consomme-t-elle ?
+    choix:
+      - texte: 50 Wh
+        juste: true
+        explication: E = P × t = 10 × 5 = 50 Wh, soit 0,05 kWh.
+      - texte: 2 W par heure
+        explication: On multiplie la puissance par la durée, on ne divise pas.
+      - texte: 50 kWh
+        explication: Attention aux préfixes. 50 Wh font 0,05 kWh.

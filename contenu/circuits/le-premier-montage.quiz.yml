@@ -1,0 +1,46 @@
+questions:
+  - question: À quoi sert la résistance placée en série avec une LED ?
+    choix:
+      - texte: À limiter le courant.
+        juste: true
+        explication: Sans elle, le courant grimperait bien au-delà de ce que la LED supporte.
+      - texte: À lui donner plus de tension.
+        explication: Au contraire, la résistance prend la tension en trop.
+      - texte: À la protéger si elle est branchée à l'envers.
+        explication: Son rôle est de limiter le courant dans le sens normal.
+  - question: Une LED de 2 V est alimentée par 12 V avec une résistance de 1 kΩ. Quel courant circule ?
+    choix:
+      - texte: 12 mA
+        explication: La résistance n'a pas 12 V à ses bornes. Il faut d'abord retirer les 2 V de la LED.
+      - texte: 10 mA
+        juste: true
+        explication: Il reste 12 − 2 = 10 V pour la résistance, et 10 V ÷ 1 kΩ = 10 mA.
+      - texte: 2 mA
+        explication: Tu as utilisé la tension de la LED. La loi d'Ohm s'applique à la résistance, avec sa propre tension.
+  - question: Les deux pattes d'une LED sont plantées dans le même groupe de cinq trous. Que se passe-t-il ?
+    choix:
+      - texte: Elle brille normalement.
+        explication: Ces cinq trous sont reliés entre eux. Il n'y a donc aucune tension entre les deux pattes.
+      - texte: Elle grille.
+        explication: Aucun courant ne la traverse, puisque la lamelle lui offre un chemin direct.
+      - texte: Elle reste éteinte, car ses pattes sont au même potentiel.
+        juste: true
+        explication: C'est la situation de la lampe pontée par un fil, vue dans le module 1.
+  - question: Par quelle patte le courant doit-il entrer dans une LED ?
+    choix:
+      - texte: La plus longue, l'anode.
+        juste: true
+        explication: Il ressort par la plus courte, la cathode.
+      - texte: La plus courte, la cathode.
+        explication: Dans ce sens, la LED bloque le courant et reste éteinte.
+      - texte: N'importe laquelle.
+        explication: C'est vrai pour une résistance, pas pour une LED, qui a un sens.
+  - question: La LED est éteinte. Tu mesures 9 V à ses bornes et 0 V aux bornes de la résistance. Que conclure ?
+    choix:
+      - texte: La pile est vide.
+        explication: Elle fournit bien 9 V, puisque tu les mesures aux bornes de la LED.
+      - texte: Aucun courant ne circule. La LED est à l'envers ou coupée.
+        juste: true
+        explication: Sans courant, la résistance a 0 V. La LED se comporte comme un interrupteur ouvert.
+      - texte: La résistance est trop petite.
+        explication: Une résistance trop petite donnerait un courant trop fort, pas un courant nul.

@@ -1,0 +1,93 @@
+figure {
+  margin: 2rem 0;
+  padding: 1.25rem;
+  border: 1px solid var(--trait);
+  border-radius: 6px;
+  background: var(--page);
+}
+
+.reglages {
+  display: grid;
+  gap: 1rem 2rem;
+
+  @media (min-width: 600px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  label {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+
+  input {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 1.75rem;
+    accent-color: var(--lien);
+  }
+}
+
+output {
+  font-weight: 700;
+}
+
+.charge {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+
+  input {
+    flex: none;
+    width: 1.15rem;
+    height: 1.15rem;
+    accent-color: var(--lien);
+  }
+}
+
+.resultat {
+  margin: 1rem 0;
+  font-family: var(--police-titre);
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+
+  span {
+    display: block;
+    color: var(--encre-2);
+    font: 1rem var(--police-texte);
+  }
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+text {
+  fill: var(--encre-2);
+  font: 14px var(--police-texte);
+}
+
+.fond {
+  fill: var(--quadrillage);
+}
+
+.niveau {
+  fill: var(--lien);
+}
+
+.grille {
+  stroke: var(--encre-2);
+}
+
+.repere {
+  stroke: var(--faux);
+  stroke-width: 3;
+}
+
+figcaption {
+  margin-top: 0.75rem;
+  color: var(--encre-2);
+  font-size: 0.95rem;
+}

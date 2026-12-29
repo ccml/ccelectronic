@@ -1,0 +1,46 @@
+questions:
+  - question: En 10 secondes, 2 coulombs traversent une section de fil. Quelle est l'intensité ?
+    choix:
+      - texte: 20 A
+        explication: Tu as multiplié. L'intensité est un débit, donc on divise la charge par la durée.
+      - texte: 5 A
+        explication: Tu as divisé la durée par la charge. C'est l'inverse, la charge divisée par la durée.
+      - texte: 0,2 A
+        juste: true
+        explication: I = Q / t = 2 / 10 = 0,2 A, soit 200 mA.
+  - question: Une lampe est branchée dans une boucle unique. On mesure 100 mA juste avant elle. Combien mesure-t-on juste après ?
+    choix:
+      - texte: 100 mA
+        juste: true
+        explication: Les charges ne disparaissent pas. Tout ce qui entre dans la lampe en ressort.
+      - texte: Moins de 100 mA, car la lampe en a consommé une partie.
+        explication: La lampe prélève de l'énergie, pas des charges. L'intensité est la même avant et après.
+      - texte: 0 mA, car le courant s'arrête dans la lampe.
+        explication: Si rien ne ressortait, les charges s'accumuleraient dans la lampe et le courant cesserait partout.
+  - question: Que signifie « le courant va du + vers le − » à l'extérieur de la pile ?
+    choix:
+      - texte: Que les électrons vont du + vers le −.
+        explication: Les électrons sont négatifs, donc attirés par le +. Ils vont du − vers le +.
+      - texte: Que c'est le sens choisi par convention, opposé à celui des électrons.
+        juste: true
+        explication: La convention date d'avant la découverte de l'électron, et tous les schémas la suivent.
+      - texte: Que des protons circulent dans le fil.
+        explication: Dans un métal, seuls des électrons se déplacent. Les protons restent dans les noyaux.
+  - question: Pourquoi une lampe s'allume-t-elle dès qu'on ferme l'interrupteur ?
+    choix:
+      - texte: Les électrons vont de l'interrupteur à la lampe presque à la vitesse de la lumière.
+        explication: Leur dérive est inférieure au millimètre par seconde. C'est l'ordre d'avancer qui se propage vite.
+      - texte: La lampe garde une réserve d'énergie pour démarrer.
+        explication: Une lampe simple ne stocke rien. Regarde plutôt du côté du fil, déjà rempli d'électrons.
+      - texte: Le fil est déjà plein d'électrons, qui se mettent en marche presque tous ensemble.
+        juste: true
+        explication: C'est comme l'eau d'un tuyau déjà plein, qui sort dès qu'on ouvre le robinet.
+  - question: Combien valent 15 mA en ampères ?
+    choix:
+      - texte: 0,15 A
+        explication: Il manque un facteur dix. « Milli » signifie un millième, donc on divise par 1 000.
+      - texte: 0,015 A
+        juste: true
+        explication: 15 / 1 000 = 0,015 A. C'est un courant typique pour une LED.
+      - texte: 15 000 A
+        explication: Tu as multiplié par 1 000 au lieu de diviser. Ce serait l'intensité d'un éclair.

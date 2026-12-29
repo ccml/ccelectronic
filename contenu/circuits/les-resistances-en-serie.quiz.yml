@@ -1,0 +1,46 @@
+questions:
+  - question: Trois résistances de 100 Ω sont en série. Quelle est la résistance équivalente ?
+    choix:
+      - texte: 300 Ω
+        juste: true
+        explication: En série, les résistances s'additionnent.
+      - texte: 100 Ω
+        explication: Chacune freine le courant à son tour. Leurs effets s'ajoutent.
+      - texte: Environ 33 Ω
+        explication: Tu as divisé. En série, le total est toujours plus grand que chaque résistance.
+  - question: Une résistance de 100 Ω et une de 300 Ω sont en série. Que peut-on dire du courant ?
+    choix:
+      - texte: Il est plus grand dans celle de 100 Ω, qui freine moins.
+        explication: Il n'y a qu'un seul chemin. Les charges qui traversent l'une traversent forcément l'autre.
+      - texte: Il est le même dans les deux.
+        juste: true
+        explication: C'est la définition même du montage en série.
+      - texte: Il est plus grand dans la première rencontrée.
+        explication: Le courant ne s'use pas en chemin, et l'ordre ne compte pas.
+  - question: Ces mêmes résistances de 100 Ω et 300 Ω sont alimentées sous 8 V. Quelle tension a celle de 300 Ω ?
+    choix:
+      - texte: 4 V
+        explication: Le partage n'est égal que pour des résistances identiques.
+      - texte: 2 V
+        explication: C'est la part de celle de 100 Ω. La plus grande résistance prend la plus grande part.
+      - texte: 6 V
+        juste: true
+        explication: I = 8 / 400 = 0,02 A, donc U = 300 × 0,02 = 6 V.
+  - question: On échange la place de deux résistances en série. Que se passe-t-il ?
+    choix:
+      - texte: Le courant change.
+        explication: La somme des résistances reste la même, donc le courant aussi.
+      - texte: Leurs tensions s'échangent.
+        explication: Chacune garde sa valeur et le même courant, donc la même tension.
+      - texte: Rien ne change.
+        juste: true
+        explication: Ni le courant, ni la tension aux bornes de chaque résistance ne dépendent de l'ordre.
+  - question: Une guirlande de dix lampes en série est allumée. L'une d'elles casse et coupe le circuit. Que font les autres ?
+    choix:
+      - texte: Elles brillent un peu plus fort.
+        explication: Ce serait le cas si la lampe était remplacée par un fil. Ici, la boucle est coupée.
+      - texte: Elles s'éteignent toutes.
+        juste: true
+        explication: Il n'y a qu'un chemin. S'il est coupé en un point, le courant est nul partout.
+      - texte: Seules celles placées après s'éteignent.
+        explication: Le courant est nul dans toute la boucle, avant comme après la coupure.

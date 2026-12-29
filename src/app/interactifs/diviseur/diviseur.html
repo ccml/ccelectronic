@@ -1,0 +1,58 @@
+<figure>
+  <div class="reglages">
+    <label>
+      <span>{{ 'diviseur.r1' | translate }}</span>
+      <output>{{ ohms(r1()) }}</output>
+      <input
+        type="range"
+        min="0"
+        [max]="dernierIndice"
+        step="1"
+        [value]="indice1()"
+        [attr.aria-valuetext]="ohms(r1())"
+        (input)="indice1.set(valeur($event))"
+      />
+    </label>
+    <label>
+      <span>{{ 'diviseur.r2' | translate }}</span>
+      <output>{{ ohms(r2()) }}</output>
+      <input
+        type="range"
+        min="0"
+        [max]="dernierIndice"
+        step="1"
+        [value]="indice2()"
+        [attr.aria-valuetext]="ohms(r2())"
+        (input)="indice2.set(valeur($event))"
+      />
+    </label>
+  </div>
+
+  <label class="charge">
+    <input type="checkbox" [checked]="avecCharge()" (change)="avecCharge.set(coche($event))" />
+    {{ 'diviseur.charge' | translate }}
+  </label>
+
+  <p class="resultat" aria-live="polite">
+    {{ 'diviseur.sortie' | translate }} : <strong>{{ sortie() | number: '1.0-2' }} V</strong>
+    @if (avecCharge()) {
+      <span>{{ 'diviseur.aVide' | translate }} : {{ aVide() | number: '1.0-2' }} V</span>
+    }
+  </p>
+
+  <svg
+    viewBox="0 0 520 80"
+    role="img"
+    [attr.aria-label]="'diviseur.description' | translate: { sortie: (sortie() | number: '1.0-2') }"
+  >
+    <rect class="fond" x="20" y="12" width="480" height="32" />
+    <rect class="niveau" x="20" y="12" [attr.width]="x(sortie()) - 20" height="32" />
+    @for (g of graduations; track g.v) {
+      <line class="grille" [attr.x1]="g.x" [attr.x2]="g.x" y1="44" y2="52" />
+      <text [attr.x]="g.x" y="70" text-anchor="middle">{{ g.v }} V</text>
+    }
+    <line class="repere" [attr.x1]="x(aVide())" [attr.x2]="x(aVide())" y1="6" y2="50" />
+  </svg>
+
+  <figcaption>{{ 'diviseur.legende' | translate }}</figcaption>
+</figure>

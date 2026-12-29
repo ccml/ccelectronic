@@ -1,0 +1,46 @@
+questions:
+  - question: Dans un nœud entrent 80 mA. Une branche en emporte 50. Que passe-t-il dans l'autre branche de sortie ?
+    choix:
+      - texte: 40 mA, car le courant se partage en deux.
+        explication: Le partage n'est égal que si les branches sont identiques. Ici, l'une en prend déjà 50.
+      - texte: 30 mA
+        juste: true
+        explication: "Ce qui entre doit ressortir : 80 = 50 + 30."
+      - texte: 130 mA
+        explication: Tu as additionné. Il ne peut pas sortir plus de courant qu'il n'en entre.
+  - question: Quelle idée se cache derrière la loi des mailles ?
+    choix:
+      - texte: En revenant au point de départ, on retrouve le même potentiel.
+        juste: true
+        explication: C'est comme une randonnée en boucle, où l'on descend autant que l'on a monté.
+      - texte: Le courant diminue le long de la boucle.
+        explication: Dans une boucle unique, le courant est le même partout. C'est le potentiel qui varie.
+      - texte: Chaque composant reçoit la même tension.
+        explication: La loi donne la somme des tensions, pas leur partage.
+  - question: Une boucle contient une pile de 12 V et trois composants. Deux d'entre eux ont 5 V et 4 V à leurs bornes. Et le troisième ?
+    choix:
+      - texte: 12 V
+        explication: C'est la tension de la pile. Les trois composants doivent se la partager.
+      - texte: 9 V
+        explication: C'est la somme des deux premiers. Il reste à la soustraire de 12.
+      - texte: 3 V
+        juste: true
+        explication: 12 = 5 + 4 + 3.
+  - question: Ton calcul donne un courant de −8 mA dans une branche. Que faut-il en penser ?
+    choix:
+      - texte: Il y a forcément une erreur de calcul.
+        explication: Pas forcément. Un signe négatif a un sens bien précis.
+      - texte: Le courant vaut 8 mA, dans le sens opposé à la flèche dessinée.
+        juste: true
+        explication: Le sens choisi au départ était arbitraire, et le signe le corrige.
+      - texte: Aucun courant ne circule dans cette branche.
+        explication: Il faudrait trouver 0 mA pour le dire.
+  - question: Peut-on appliquer les lois de Kirchhoff à un circuit qui contient une LED ?
+    choix:
+      - texte: Oui, elles valent pour tous les composants.
+        juste: true
+        explication: Elles viennent de la conservation de la charge et de l'énergie, qui ne dépend pas du composant.
+      - texte: Non, car la LED ne suit pas la loi d'Ohm.
+        explication: C'est vrai qu'elle ne la suit pas, mais les lois de Kirchhoff n'en dépendent pas.
+      - texte: Seulement si la LED est éteinte.
+        explication: Allumée ou éteinte, la charge et l'énergie se conservent toujours.

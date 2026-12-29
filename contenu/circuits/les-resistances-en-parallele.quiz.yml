@@ -1,0 +1,46 @@
+questions:
+  - question: Deux résistances de 100 Ω sont en parallèle. Quelle est la résistance équivalente ?
+    choix:
+      - texte: 200 Ω
+        explication: C'est le résultat en série. En parallèle, un chemin de plus facilite le passage.
+      - texte: 100 Ω
+        explication: Deux chemins laissent passer deux fois plus de courant qu'un seul.
+      - texte: 50 Ω
+        juste: true
+        explication: Deux résistances identiques en parallèle valent la moitié de l'une d'elles.
+  - question: Qu'ont en commun deux composants en parallèle ?
+    choix:
+      - texte: La même tension
+        juste: true
+        explication: Leurs bornes sont reliées aux deux mêmes points.
+      - texte: Le même courant
+        explication: C'est le cas en série. En parallèle, le courant se partage entre les branches.
+      - texte: La même puissance
+        explication: Seulement s'ils sont identiques. Sinon, leurs courants diffèrent, donc leurs puissances aussi.
+  - question: Une résistance de 100 Ω et une de 1 kΩ sont en parallèle. Sans calculer, que vaut à peu près l'ensemble ?
+    choix:
+      - texte: Un peu plus de 1 kΩ
+        explication: Ce serait le cas en série, où le total dépasse la plus grande.
+      - texte: Un peu moins de 100 Ω
+        juste: true
+        explication: Le résultat est toujours plus petit que la plus petite. Le calcul donne environ 91 Ω.
+      - texte: Environ 550 Ω, la moyenne des deux
+        explication: Le courant ne fait pas de moyenne. Il profite surtout du chemin le plus facile.
+  - question: Une lampe est branchée sur une bonne source. On ajoute une seconde lampe identique en parallèle. Que fait la première ?
+    choix:
+      - texte: Elle brille autant qu'avant.
+        juste: true
+        explication: Sa tension n'a pas changé, donc son courant non plus. C'est la source qui fournit davantage.
+      - texte: Elle brille deux fois moins, car elles se partagent le courant.
+        explication: Le courant total n'est pas fixé d'avance. La source en fournit deux fois plus.
+      - texte: Elle s'éteint.
+        explication: Rien ne coupe son chemin. Sa tension reste celle de la source.
+  - question: Sous 12 V, une branche de 600 Ω et une de 400 Ω sont en parallèle. Quel courant la source fournit-elle ?
+    choix:
+      - texte: 12 mA
+        explication: Tu as additionné les résistances comme en série. Calcule plutôt chaque branche séparément.
+      - texte: 20 mA
+        explication: C'est le courant de la branche de 600 Ω seule. Il faut ajouter l'autre.
+      - texte: 50 mA
+        juste: true
+        explication: "12 / 600 = 20 mA et 12 / 400 = 30 mA, soit 50 mA au total."

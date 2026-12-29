@@ -1,0 +1,59 @@
+<section class="ouverture">
+  <div class="conteneur">
+    <h1>{{ seo.nomSite }}</h1>
+    <p class="accroche">{{ 'site.accroche' | translate }}</p>
+    @if (appel(); as a) {
+      <a class="bouton" [routerLink]="['/', a.lecon.module, a.lecon.slug]">{{
+        a.cle | translate: { titre: a.lecon.titre }
+      }}</a>
+    }
+  </div>
+  <svg class="resistance" viewBox="0 0 800 170" aria-hidden="true">
+    <path d="M-2000 85H110M690 85H2800" stroke="var(--encre-2)" stroke-width="9" />
+    <path
+      d="M140 15h70q18 0 30 12h320q12-12 30-12h70q40 0 40 40v60q0 40-40 40h-70q-18 0-30-12H240q-12 12-30 12h-70q-40 0-40-40V55q0-40 40-40z"
+      fill="#e3c79b"
+      stroke="var(--encre)"
+      stroke-width="3"
+    />
+    @for (a of anneaux; track a.x) {
+      <rect
+        [attr.x]="a.x - 17"
+        [attr.y]="a.bout ? 16.5 : 28.5"
+        width="34"
+        [attr.height]="a.bout ? 137 : 113"
+        [attr.fill]="a.couleur"
+      />
+    }
+  </svg>
+</section>
+
+<section class="conteneur programme" aria-labelledby="titre-programme">
+  <h2 id="titre-programme">{{ 'accueil.programme' | translate }}</h2>
+  <p class="note">{{ 'accueil.note' | translate }}</p>
+
+  @for (m of contenu.modules; track m.slug) {
+    <article class="module">
+      <app-numero [chiffre]="m.ordre" class="module-numero" />
+      <div>
+        <h3>
+          <a [routerLink]="['/', m.slug]">{{ m.titre }}</a>
+        </h3>
+        <p>{{ m.description }}</p>
+      </div>
+      <ol>
+        @for (l of contenu.leconsDe(m.slug); track l.slug) {
+          <li>
+            <a [routerLink]="['/', m.slug, l.slug]">{{ l.titre }}</a>
+            @if (progression.maitrisee(l)) {
+              <span class="maitrisee">{{ 'lecon.maitrisee' | translate }}</span>
+            }
+          </li>
+        }
+        @for (titre of m.aVenir; track titre) {
+          <li class="a-venir">{{ titre }}</li>
+        }
+      </ol>
+    </article>
+  }
+</section>

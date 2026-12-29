@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start"],
+      "port": 4201
+    },
+    {
+      "name": "ssr",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "serve:ssr"],
+      "port": 4010
+    }
+  ]
+}

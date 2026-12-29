@@ -1,0 +1,46 @@
+questions:
+  - question: Que signifie l'indication « 9 V » sur une pile ?
+    choix:
+      - texte: Elle contient 9 coulombs de charge.
+        explication: Le volt ne mesure pas une charge mais l'énergie donnée à chaque coulomb.
+      - texte: Elle fournit 9 joules à chaque coulomb qui la traverse.
+        juste: true
+        explication: C'est la définition du volt, un joule par coulomb.
+      - texte: Elle fait toujours circuler 9 ampères.
+        explication: L'intensité dépend de ce qu'on branche dessus. La pile fixe la tension, pas le courant.
+  - question: Le point A est à 3 V et le point B à 5 V par rapport à la masse. Que vaut la tension entre A et B, notée U(AB) ?
+    choix:
+      - texte: 8 V
+        explication: On soustrait les potentiels, on ne les additionne pas.
+      - texte: 2 V
+        explication: La valeur est bonne, mais pas le signe. On calcule A moins B, soit 3 − 5.
+      - texte: −2 V
+        juste: true
+        explication: U(AB) = 3 − 5 = −2 V. Le signe indique que A est plus bas que B.
+  - question: Pourquoi l'oiseau posé sur un seul fil à haute tension ne risque-t-il rien ?
+    choix:
+      - texte: Ses deux pattes sont presque au même potentiel.
+        juste: true
+        explication: Sans différence de potentiel entre ses pattes, rien ne pousse un courant notable à travers lui.
+      - texte: Ses pattes sont parfaitement isolantes.
+        explication: Elles ne le protégeraient pas à 20 000 V. S'il touchait aussi le pylône, il serait électrocuté.
+      - texte: Il n'y a pas de courant dans le fil.
+        explication: Il y en a beaucoup, mais il suit le fil et non l'oiseau.
+  - question: Quelle phrase est correcte ?
+    choix:
+      - texte: Une tension de 20 mA traverse la LED.
+        explication: Le milliampère est une unité d'intensité, et une tension ne traverse rien.
+      - texte: Un courant de 2 V circule dans la LED.
+        explication: Le volt est une unité de tension. Le courant se donne en ampères.
+      - texte: Il y a 2 V aux bornes de la LED, et 20 mA la traversent.
+        juste: true
+        explication: La tension existe entre deux bornes, le courant passe à travers le composant.
+  - question: Qu'est-ce que la masse d'un circuit ?
+    choix:
+      - texte: Le point choisi comme référence, à 0 V.
+        juste: true
+        explication: C'est le « niveau de la mer » du circuit. Tous les potentiels se donnent par rapport à lui.
+      - texte: Un fil obligatoirement planté dans le sol.
+        explication: Une lampe de poche a une masse sans être reliée à la terre. Ce sont deux notions distinctes.
+      - texte: Le poids total des composants.
+        explication: Le mot est le même qu'en mécanique, mais il désigne ici une référence de potentiel.

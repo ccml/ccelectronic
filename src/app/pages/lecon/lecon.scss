@@ -1,0 +1,102 @@
+:host {
+  display: block;
+}
+
+.situation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  margin: 0 0 1.5rem;
+  color: var(--encre-2);
+}
+
+.entete {
+  max-width: var(--mesure);
+  margin-bottom: 2rem;
+
+  h1 {
+    margin: 0 0 1rem;
+  }
+}
+
+.chapo {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.meta {
+  margin: 0;
+  color: var(--encre-2);
+  font-size: 0.95rem;
+}
+
+.prerequis {
+  max-width: var(--mesure);
+  margin: 0 0 2rem;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid var(--code-4);
+  border-radius: 6px;
+  background: #fdf6da;
+}
+
+.objectifs {
+  max-width: var(--mesure);
+  margin-bottom: 2.5rem;
+  padding-block: 1.25rem;
+  border-block: 1px solid var(--trait);
+
+  h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+    letter-spacing: 0;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.2rem;
+  }
+
+  li {
+    padding: 0.15rem 0;
+  }
+}
+
+.voisines {
+  display: grid;
+  gap: 1.5rem;
+  max-width: var(--mesure);
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--trait);
+
+  @media (min-width: 700px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  a {
+    font-family: var(--police-titre);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  span {
+    display: block;
+    color: var(--encre-2);
+    font: 0.9rem/1.5 var(--police-texte);
+  }
+
+  .suivante {
+    @media (min-width: 700px) {
+      grid-column: 2;
+      text-align: right;
+    }
+  }
+}

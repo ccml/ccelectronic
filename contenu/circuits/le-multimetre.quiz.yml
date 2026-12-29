@@ -1,0 +1,46 @@
+questions:
+  - question: Comment mesure-t-on la tension aux bornes d'une résistance dans un circuit alimenté ?
+    choix:
+      - texte: En ouvrant la boucle pour y insérer l'appareil.
+        explication: C'est la méthode pour un courant. Une tension se mesure entre deux points, sans rien couper.
+      - texte: En touchant ses deux bornes avec les pointes.
+        juste: true
+        explication: Le voltmètre se place en parallèle avec le composant.
+      - texte: En retirant la résistance du circuit.
+        explication: Hors du circuit, elle n'aurait plus de tension à ses bornes. C'est la méthode pour mesurer des ohms.
+  - question: Pourquoi ne faut-il jamais relier un ampèremètre aux deux bornes d'une pile ?
+    choix:
+      - texte: Il affichera une valeur négative.
+        explication: Un signe négatif indique seulement des cordons inversés. Ici, le risque est réel.
+      - texte: Sa grande résistance viderait la pile.
+        explication: C'est l'inverse. Sa résistance est presque nulle.
+      - texte: Il se comporte comme un fil et crée un court-circuit.
+        juste: true
+        explication: Le courant devient très grand. Au mieux, seul le fusible de l'appareil grille.
+  - question: Tu lis 3,3 V aux bornes d'une résistance de 330 Ω. Quel courant circule ?
+    choix:
+      - texte: 10 mA
+        juste: true
+        explication: 3,3 / 330 = 0,01 A. Pas besoin d'ouvrir le circuit.
+      - texte: 100 mA
+        explication: Il y a un facteur dix de trop. 3,3 / 330 = 0,01 A.
+      - texte: Impossible à savoir sans ampèremètre.
+        explication: La loi d'Ohm suffit, puisque tu connais U et R.
+  - question: Une résistance de 1 kΩ, encore soudée dans un circuit éteint, affiche 400 Ω. Quelle est l'explication la plus probable ?
+    choix:
+      - texte: Le code couleur est faux.
+        explication: C'est très rare. Pense plutôt à ce qui entoure la résistance dans le circuit.
+      - texte: D'autres composants sont en parallèle avec elle.
+        juste: true
+        explication: En parallèle, la résistance mesurée est toujours plus petite. Il faut isoler le composant.
+      - texte: Elle est coupée.
+        explication: Une résistance coupée tendrait vers une valeur infinie, pas vers une valeur plus faible.
+  - question: Que se passe-t-il si tu inverses les cordons du voltmètre ?
+    choix:
+      - texte: L'appareil est détruit.
+        explication: Aucun risque sous quelques volts. Seul le signe change.
+      - texte: Il affiche zéro.
+        explication: La différence de potentiel existe toujours. Elle est simplement comptée dans l'autre sens.
+      - texte: Il affiche la même valeur avec un signe moins.
+        juste: true
+        explication: U(BA) est l'opposé de U(AB), comme tu l'as vu dans la leçon sur la tension.

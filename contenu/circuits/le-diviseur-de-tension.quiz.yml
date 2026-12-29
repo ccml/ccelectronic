@@ -1,0 +1,46 @@
+questions:
+  - question: Un diviseur est alimenté sous 10 V, avec R1 = 4 kΩ et R2 = 1 kΩ. Quelle est la tension aux bornes de R2 ?
+    choix:
+      - texte: 2,5 V
+        explication: Tu as divisé R2 par R1. Il faut diviser par la somme des deux.
+      - texte: 2 V
+        juste: true
+        explication: R2 représente un cinquième du total, soit 10 / 5 = 2 V.
+      - texte: 8 V
+        explication: C'est la tension aux bornes de R1, qui prend les quatre cinquièmes.
+  - question: On multiplie R1 et R2 par dix, sans rien brancher en sortie. Que devient la tension de sortie ?
+    choix:
+      - texte: Elle est divisée par dix.
+        explication: C'est le courant qui est divisé par dix. Le partage de la tension reste le même.
+      - texte: Elle est multipliée par dix.
+        explication: Elle dépasserait la tension d'entrée, ce qui est impossible ici.
+      - texte: Elle ne change pas.
+        juste: true
+        explication: Seul le rapport des résistances compte.
+  - question: On branche un appareil sur la sortie d'un diviseur. Pourquoi la tension y baisse-t-elle ?
+    choix:
+      - texte: L'appareil se place en parallèle avec R2, et l'ensemble a une résistance plus petite.
+        juste: true
+        explication: Sa part dans le total diminue, donc sa tension aussi.
+      - texte: L'appareil consomme les électrons de la sortie.
+        explication: Les électrons ne sont jamais consommés. Regarde plutôt ce que devient la résistance.
+      - texte: La pile se vide aussitôt.
+        explication: La tension de la pile reste presque la même. C'est le partage qui change.
+  - question: R1 est remplacée par un capteur dont la résistance augmente. Que fait la tension aux bornes de R2 ?
+    choix:
+      - texte: Elle augmente.
+        explication: La part de R2 dans le total devient plus petite, pas plus grande.
+      - texte: Elle diminue.
+        juste: true
+        explication: Le total augmente alors que R2 reste fixe, donc sa part diminue.
+      - texte: Elle ne change pas, puisque R2 est fixe.
+        explication: La valeur de R2 est fixe, mais sa part du total ne l'est pas.
+  - question: Pour quel usage un diviseur de tension convient-il ?
+    choix:
+      - texte: Faire tourner un moteur de 3 V avec une pile de 9 V.
+        explication: Le moteur a une faible résistance et ferait s'effondrer la sortie.
+      - texte: Alimenter une lampe puissante.
+        explication: Comme le moteur, la lampe est une charge trop forte. Le diviseur gaspillerait aussi beaucoup d'énergie.
+      - texte: Donner à un circuit de mesure une tension qui dépend de la lumière.
+        juste: true
+        explication: C'est une information, lue par un circuit qui ne prélève presque aucun courant.

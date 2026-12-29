@@ -1,0 +1,62 @@
+<h2 id="quiz">{{ 'quiz.titre' | translate }}</h2>
+<p class="consigne">
+  {{ (dejaMaitrisee() && !termine() ? 'quiz.dejaMaitrisee' : 'quiz.consigne') | translate }}
+</p>
+
+<ol class="questions">
+  @for (q of questions(); track $index; let i = $index) {
+    <li>
+      <p class="question" [id]="'question-' + i" [innerHTML]="q.question | confiance"></p>
+      <div class="choix" role="group" [attr.aria-labelledby]="'question-' + i">
+        @for (c of q.choix; track $index; let j = $index) {
+          <button
+            type="button"
+            [attr.aria-pressed]="reponses()[i] === j"
+            [attr.aria-disabled]="reponses()[i] !== null"
+            [class.repondu]="reponses()[i] !== null"
+            [class.juste]="reponses()[i] !== null && c.juste"
+            [class.faux]="reponses()[i] === j && !c.juste"
+            (click)="repondre(i, j)"
+          >
+            <span [innerHTML]="c.texte | confiance"></span>
+          </button>
+        }
+      </div>
+      <div aria-live="polite">
+        @if (reponses()[i] !== null) {
+          <p class="correction">
+            <strong>{{
+              (q.choix[reponses()[i]!].juste ? 'quiz.juste' : 'quiz.faux') | translate
+            }}</strong
+            >&ngsp;<span [innerHTML]="q.choix[reponses()[i]!].explication | confiance"></span>
+          </p>
+        }
+      </div>
+    </li>
+  }
+</ol>
+
+<div aria-live="polite">
+  @if (termine()) {
+    <div class="bilan">
+      <p class="score">
+        {{ 'quiz.score' | translate: { bonnes: bonnes(), total: questions().length } }}
+      </p>
+      <p>{{ (reussi() ? 'quiz.reussi' : 'quiz.aRevoir') | translate }}</p>
+      <p class="actions">
+        @if (reussi()) {
+          @if (suivante(); as s) {
+            <a class="bouton" [routerLink]="['/', s.module, s.slug]">{{
+              'quiz.suivante' | translate: { titre: s.titre }
+            }}</a>
+          } @else {
+            {{ 'quiz.finDuCours' | translate }}
+          }
+        }
+        <button type="button" class="recommencer" (click)="recommencer()">
+          {{ 'quiz.recommencer' | translate }}
+        </button>
+      </p>
+    </div>
+  }
+</div>

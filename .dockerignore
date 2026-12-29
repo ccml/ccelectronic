@@ -1,0 +1,16 @@
+node_modules
+dist
+.angular
+.claude
+.git
+.vscode
+.DS_Store
+src/generated
+public/sitemap.xml
+public/contenu-images
+# Carnet du professeur : il contient les réponses et ne concerne pas le site.
+suivi
+Dockerfile
+.dockerignore
+*.md
+!contenu/**/*.md

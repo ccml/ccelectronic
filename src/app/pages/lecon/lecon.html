@@ -1,0 +1,57 @@
+<article class="conteneur page">
+  <p class="situation">
+    <app-numero [chiffre]="moduleFiche().ordre" />
+    <a [routerLink]="['/', moduleFiche().slug]">{{ moduleFiche().titre }}</a>
+    <span>{{ 'lecon.numero' | translate: { numero: fiche().numero } }}</span>
+  </p>
+
+  <header class="entete">
+    <h1>{{ fiche().titre }}</h1>
+    <p class="chapo">{{ fiche().description }}</p>
+    <p class="meta">
+      {{ 'lecon.lecture' | translate: { minutes: fiche().minutesLecture } }}
+      <time [attr.datetime]="fiche().miseAJour">{{
+        'lecon.miseAJour' | translate: { date: (fiche().miseAJour | date: 'longDate') }
+      }}</time>
+    </p>
+  </header>
+
+  @if (prerequis(); as p) {
+    <p class="prerequis" role="note">
+      {{ 'lecon.prerequis' | translate }}
+      <a [routerLink]="['/', p.module, p.slug]">{{ p.titre }}</a>
+    </p>
+  }
+
+  @if (corps.hasValue()) {
+    <section class="objectifs" aria-labelledby="titre-objectifs">
+      <h2 id="titre-objectifs">{{ 'lecon.objectifs' | translate }}</h2>
+      <ul>
+        @for (o of corps.value().objectifs; track $index) {
+          <li [innerHTML]="o | confiance"></li>
+        }
+      </ul>
+    </section>
+    <app-contenu-html [html]="corps.value().html" />
+    <app-quiz [lecon]="fiche()" [questions]="corps.value().quiz" />
+  } @else if (corps.error()) {
+    <p role="alert">{{ 'lecon.erreur' | translate }}</p>
+  } @else {
+    <p aria-live="polite">{{ 'lecon.chargement' | translate }}</p>
+  }
+
+  <nav class="voisines" [attr.aria-label]="'lecon.navigation' | translate">
+    @if (voisines().precedente; as p) {
+      <a [routerLink]="['/', p.module, p.slug]">
+        <span>{{ 'lecon.precedente' | translate }}</span>
+        {{ p.titre }}
+      </a>
+    }
+    @if (voisines().suivante; as s) {
+      <a class="suivante" [routerLink]="['/', s.module, s.slug]">
+        <span>{{ 'lecon.suivante' | translate }}</span>
+        {{ s.titre }}
+      </a>
+    }
+  </nav>
+</article>
